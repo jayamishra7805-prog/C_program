@@ -1,13 +1,13 @@
 #include<stdio.h>
 int main(){
-//Area of circle:
-//float r ,area,cir;
-//printf("Enter the value of radius\n :");
-//scanf("%f",&r);
-//area = 3.14*r*r;
-//cir = 2*3.14*r;
-//printf("The value of area is =%f\n",area);
-//printf("The value of circumference is =%f\n",cir);
+Area of circle:
+float r ,area,cir;
+printf("Enter the value of radius\n :");
+scanf("%f",&r);
+area = 3.14*r*r;
+cir = 2*3.14*r;
+printf("The value of area is =%f\n",area);
+printf("The value of circumference is =%f\n",cir);
 
 float b,h,area;
 printf("Enter the value of base and height\n :");
